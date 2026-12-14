@@ -1,1 +1,34 @@
-Video coming soon
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+    video {
+      width: 100%;
+      height: 100%;
+      max-width: 100vw;
+      max-height: 100vh;
+      object-fit: contain;
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+  <video controls autoplay muted playsinline preload="metadata">
+    <source src="https://promotion.mirajmdmosarfhosain.workers.dev" type="video/mp4">
+  </video>
+</body>
+</html>
